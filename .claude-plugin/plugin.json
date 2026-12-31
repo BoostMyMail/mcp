@@ -1,1 +1,17 @@
+{
+  "name": "boostmymail-signatures",
+  "displayName": "BoostMyMail Signatures",
+  "version": "0.4.0",
+  "description": "Rédige vos mails Outlook avec la signature officielle de votre entreprise, gérée dans BoostMyMail. / Drafts Outlook emails with your official company signature, managed in BoostMyMail.",
+  "author": {
+    "name": "Boost My Mail",
+    "url": "https://www.boostmymail.com/"
+  },
+  "icon": "./logo.png",
+  "homepage": "https://www.boostmymail.com/",
+  "supportUrl": "https://www.boostmymail.com/contact/",
+  "privacyPolicyUrl": "https://www.boostmymail.com/politique-de-confidentialite/",
+  "termsOfServiceUrl": "https://www.boostmymail.com/cgs/",
+  "keywords": ["mail", "email", "signature", "outlook", "microsoft-365", "boostmymail"]
+}
 

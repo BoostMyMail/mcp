@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boostmymail-signatures": {
+      "type": "http",
+      "url": "https://mcp.boostmymail.com/mcp"
+    }
+  }
+}
